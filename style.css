@@ -1,0 +1,80 @@
+@font-face {
+  font-family: "Felidae";
+  src: url("fonts/Felidae.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+body {
+  font-family: "Felidae", sans-serif; 
+}
+
+header {
+  display: flex; /* make the container flex */
+  justify-content: space-between; /* logo is on right side, menu - left */
+  align-items: center; /* vertical alignment */
+  padding: 10px 20px;
+  background-color: #021038;
+  color: white;
+}
+
+.logo {
+  height: 60px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+p{
+  max-width: 250px;
+}
+
+img{
+  max-width:240px;
+  height: auto;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.menu li a:hover {
+  color: #ffcc00; /* при наведении меняем цвет */
+}
+
+.card-row{
+  display: flex; /* make the container flex */
+  justify-content: center;
+  gap:30px;
+  margin-top:40px;
+  flex-wrap: wrap;
+}
+
+.card{
+  border: 1px solid #021c61;
+  padding: 20px;
+  display: block;
+  text-align:center;
+}
+
+.card:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.button-card {
+  margin-top: 25px;
+  height: 50px;
+  width: 170px;
+  border: none;
+  background-color: #021c61;
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+}
